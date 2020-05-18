@@ -6,11 +6,8 @@
 ***
 3. Assign Task
 
-Project Planning and Analysis-Taqiuddin
-System Design and Implementation-Enrico Julian
-Project Report and Progress Report-Nurfarahanis
-System Testing-Syafiqah
+1.Project Planning and Analysis-Taqiuddin
+2. System Design and Implementation-Enrico Julian
+3. Project Report and Progress Report-Nurfarahanis
+4. System Testing-Syafiqah
 
-***
-
-***
