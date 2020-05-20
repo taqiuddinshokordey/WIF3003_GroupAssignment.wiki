@@ -7,7 +7,7 @@
 ### Project Planning and Program Design	
  [Project Planning](Project-Planning-and-Implementation)	
 
- [Selection of Development tools](Local-test)	
+ [Selection of Development tools](Selection-of-development-Tools)	
 
 ### Project Progress and Issue Encountered
  [Week 7](Analysis-and-diagnostics)
