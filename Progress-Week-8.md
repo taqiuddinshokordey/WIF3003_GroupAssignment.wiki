@@ -23,3 +23,6 @@
 * Finalization of project planning
 * Project Design in progress.
 2. Creation of Wiki Pages for Progress planning and Github REPO for version control.
+
+# Issue Encountered
+1. Problems-Solutions-Issued by
