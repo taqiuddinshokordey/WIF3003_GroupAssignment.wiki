@@ -1,26 +1,17 @@
 # Menu
 ### [Introduction](home) 
-``
- [Examples](Examples)	
 
- [Features](Features)	
+# Team Formation and Responsibility	
+ [Responsibiity](Interfaces)	
+ 
+# Project Planning and Program Design	
+ [Project Planning](Local-test)	
+ [Selection of Development tools](Local-test)	
 
-# Test Design	
- [Interfaces](Interfaces)	
- [XML specification](XML-specification)	
+# Project Progress and Issue Encountered
+ [Week 7](Analysis-and-diagnostics)
+ [Week 8](Analysis-and-diagnostics)	
 
- [Test_create tool](Test_create-tool)	
-
-# Running a test	
- [Local test](Local-test)	
-
- [Remote test](Remote-test)	
-
- [Pooling tests](Pooling-tests)	
-
- [Sample rate](Sample-rate)	
-
-# Other	
- [Analysis and diagnostics](Analysis-and-diagnostics)	
-
- [Troubleshooting](Troubleshooting)
+# Demo Video and Code
+[Demo Video](Analysis-and-diagnostics)
+[Code](Analysis-and-diagnostics)
