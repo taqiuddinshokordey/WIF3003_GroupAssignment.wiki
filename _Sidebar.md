@@ -1,7 +1,7 @@
 # Menu
 ### [Introduction](home) 
 
-# Team Formation and Responsibility	
+### Team Formation and Responsibility	
  [Responsibiity](Task-Assignment)	
  
 # Project Planning and Program Design	
