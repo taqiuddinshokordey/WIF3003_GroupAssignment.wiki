@@ -2,10 +2,10 @@
 ### [Introduction](home) 
 
 # Team Formation and Responsibility	
- [Responsibiity](Interfaces)	
+ [Responsibiity](Task-Assignment)	
  
 # Project Planning and Program Design	
- [Project Planning](Local-test)	
+ [Project Planning](Project-Planning-and-Implementation)	
 
  [Selection of Development tools](Local-test)	
 
