@@ -12,7 +12,7 @@
 ### Project Progress and Issue Encountered
  [Week 7](progress-week-7)
 
- [Week 8](Analysis-and-diagnostics)	
+ [Week 8](Progress-Week-8)	
 
 ### Demo Video and Code
 [Demo Video](Analysis-and-diagnostics)
