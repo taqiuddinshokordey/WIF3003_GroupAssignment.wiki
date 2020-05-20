@@ -10,7 +10,7 @@
  [Selection of Development tools](Selection-of-development-Tools)	
 
 ### Project Progress and Issue Encountered
- [Week 7](Analysis-and-diagnostics)
+ [Week 7](progress-week-7)
 
  [Week 8](Analysis-and-diagnostics)	
 
