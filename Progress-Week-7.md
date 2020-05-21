@@ -1,4 +1,4 @@
-## **Week 7 By individual**
+## **Progress of Week 7 By individual**
 
 **Taqiuddin**
 1. Task distribution to all members of the group.
