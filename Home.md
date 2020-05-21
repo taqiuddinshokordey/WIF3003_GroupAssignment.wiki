@@ -1,6 +1,7 @@
 # Welcome to the WIF3003_GroupAssignment wiki!
 
-### Group Assignment Wiki for WIF3003 Concurrent Programming - University of Malaya
+### Group Assignment Wiki for WIF3003 Concurrent Programming 
+(University of Malaya)
 
 ***
 
