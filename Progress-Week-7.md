@@ -6,7 +6,7 @@
 1. Task Acceptance from group leader.
 2. Discussion of Project planning and design.
 
-# Siti Nurfarahanis
+# Siti Nurfarhanis
 1. Task Acceptance from group leader.
 2. Discussion of Project planning and design.
 
