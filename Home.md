@@ -1,8 +1,10 @@
 # Welcome to the WIF3003_GroupAssignment wiki!
 
-### This is our Group Assignment Wiki for WIF3003 Concurrent Programming.
+### Group Assignment Wiki for WIF3003 Concurrent Programming - University of Malaya
 
-This Group Consist of 4 people which are
+***
+
+Group member:
 
 1. Muhammad Taqiuddin bin Shokordey WIF160072 - Group Leader
 2. Enrico Julian WIF160719 - Lead Programmer
