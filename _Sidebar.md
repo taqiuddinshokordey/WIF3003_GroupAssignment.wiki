@@ -14,6 +14,8 @@
 
  [Week 8](Progress-Week-8)	
 
+ [Week 9](Progress-Week-9)
+	
 ### System Implementation 
 [Demo Video](demo-video)
 
