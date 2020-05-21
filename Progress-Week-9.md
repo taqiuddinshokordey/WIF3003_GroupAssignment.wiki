@@ -1,1 +1,24 @@
-## Week 9 By Individual
+## **Progress of Week 9 By individual**
+
+**Taqiuddin**
+1. Discussion of project design and development.
+2. Contribute idea on how the project will looks like. 
+2. Research on Multithreading and other concurrent concept.
+
+**Enrico**
+1. Discussion of project design and development.
+2. Produce pseudocode for project design purpose.
+3. Research on Multithreading and other concurrent concept.
+
+**Siti Nurfarhanis**
+1. Discussion of project design and development. 
+2. Do the documentation in Wiki pages. 
+3. Research on Multithreading and other concurrent concept.
+
+**Syafiqah**
+1. Discussion of project design and development. 
+
+***
+
+## **Week 9 Overall Progress**
+ By week 9, our project assignment already started to be form. 
