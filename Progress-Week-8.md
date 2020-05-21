@@ -29,3 +29,4 @@
 ***
 
 ## **Week 8 Overall Progress**
+By week 8, the project planning has completed and we started to work on project design. Rough idea for the coding part already started but still in early phase. Wiki pages also has been procedure in week 8 for documentation purpose.  
