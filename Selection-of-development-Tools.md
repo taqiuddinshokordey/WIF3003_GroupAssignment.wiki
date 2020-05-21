@@ -1,6 +1,6 @@
 * Netbeans as our IDE 
 
-![image](https://user-images.githubusercontent.com/36468012/82467667-7e4e9b80-9af4-11ea-80a0-b51e8722c834.png)
+     ![image](https://user-images.githubusercontent.com/36468012/82467667-7e4e9b80-9af4-11ea-80a0-b51e8722c834.png)
 
 * Github for our development version control.
 
