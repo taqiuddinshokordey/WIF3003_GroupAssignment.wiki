@@ -19,3 +19,7 @@
 ***
 
 ## **Week 7 Overall Progress**
+
+***
+
+## **Issues Encountered**
