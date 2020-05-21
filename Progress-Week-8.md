@@ -11,7 +11,7 @@
 2. Creation of Wiki Pages for Progress planning and Github REPO for version control.
 3. Research on Multithreading.
 
-# Siti Nurfarahanis
+# Siti Nurfarhanis
 1. Discussion of project Planning and design.
 * Finalization of project planning
 * Project Design in progress.
