@@ -16,7 +16,7 @@
 3. Research on existing system on Multithreading and how to implements it. 
 
 **Syafiqah**
-1.Research on existing system on Multithreading and how to implements it.  
+1. Research on existing system on Multithreading and how to implements it.  
 
 ***
 
