@@ -1,24 +1,23 @@
 ## **Progress of Week 11 By individual**
 
 **Taqiuddin**
-1. Discussion on how the program will works and the flow of the system. 
-2. Research on existing system on Multithreading and hot to implements it. 
-3. Edit the Github and Wiki pages. 
+1. Discussion and further research on Multithreading.
+2. Provide ideas for the projects.
+3. Continue with the implementation phase. 
 
 **Enrico**
-1. Discussion on how the program will works and the flow of the system. 
-2. Produce pseudocode for project design purpose.
-3. Start writing the basic code for the system. 
+1. Continue with the implementation phase based on the pseudocode. 
+2. Do the testing of the system. 
 
 **Siti Nurfarhanis**
-1. Discussion on how the program will works and the flow of the system. 
+1. Discussion and do further research on this project assignment.  
 2. Do the documentation in Wiki pages. 
-3. Research on existing system on Multithreading and how to implements it. 
+3. Continue with the implementation phase.
 
 **Syafiqah**
 1. Research on existing system on Multithreading and how to implements it.  
 
 ***
 
-## **Week 10 Overall Progress**
- By week 10, our project assignment already started to developed. Some basic code already formed and further discussion will be conduct for making sure the project run smoothly. 
+## **Week 11 Overall Progress**
+ By week 11, our project assignment almost finish but we still need to discuss and do further research about Multithreading and also Locks. Testing phase also has been conducted in this week 11 before finalize it by week 12 and week 13. 
