@@ -3,6 +3,7 @@
 **Taqiuddin**
 1. Discussion on how the program will works and the flow of the system. 
 2. Research on existing system on Multithreading and hot to implements it. 
+3. Edit the Github and Wiki pages. 
 
 **Enrico**
 1. Discussion on how the program will works and the flow of the system. 
