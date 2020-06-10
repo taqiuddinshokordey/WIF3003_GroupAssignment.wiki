@@ -16,11 +16,11 @@
 
  [Week 9](Progress-Week-9)
 
- [Week 9](Progress-Week-10)
+ [Week 10](Progress-Week-10)
 
- [Week 9](Progress-Week-11)
+ [Week 11](Progress-Week-11)
 
- [Week 9](Progress-Week-12)
+ [Week 12](Progress-Week-12)
 
  [Issue Encountered](Issue-Encountered)
 	
