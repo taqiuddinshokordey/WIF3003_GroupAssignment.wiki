@@ -28,6 +28,9 @@
  [Issue Encountered](Issue-Encountered)
 	
 ### System Implementation 
-[Demo Video](demo-video)
 
 [System Implementation](System-implementation)
+
+[Demo Video](demo-video)
+
+
