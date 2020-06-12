@@ -1,3 +1,3 @@
-![Partial Demo for Project](https://img.youtube.com/vi/0eS2OOWbX24)
+![Hello](https://imgur.com/Iog2jXi)
 
-[link text](https://https://youtu.be/0eS2OOWbX24 "Partial Demo")
+[link text](https://www.youtube.com/watch?v=0eS2OOWbX24 "Partial Demo")
