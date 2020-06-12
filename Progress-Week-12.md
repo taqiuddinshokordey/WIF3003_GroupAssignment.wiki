@@ -3,7 +3,7 @@
 **Taqiuddin**
 1. Finalize task with each one of the team member. 
 2. Making sure all tasks complete on time. 
-3. Prepare demo video for lecturer to evaluation.
+3. Prepare demo video for lecturer to evaluate.
 
 **Enrico**
 1. Final stage on completing the program. 
@@ -19,4 +19,4 @@
 ***
 
 ## **Week 12 Overall Progress**
- By week 12, our project assignment has completed and we already done with the testing and debugging. Besides that, we also had finished all the documentation needed and also the demo video for lecturer references. 
+ By week 12, our project assignment has partial completed and ongoing process for testing and debugging. Besides that, we also had finished the documentation needed for second interim and also the demo video for lecturer references. 
