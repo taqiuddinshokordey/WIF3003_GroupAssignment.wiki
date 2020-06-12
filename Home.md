@@ -1,4 +1,4 @@
-# Welcome to the WIF3003_GroupAssignment wiki!
+# Welcome to the WIF3003_GroupAssignment wiki!:speech_balloon:
 
 ### Group Assignment Wiki for WIF3003 Concurrent Programming 
 (University of Malaya)
