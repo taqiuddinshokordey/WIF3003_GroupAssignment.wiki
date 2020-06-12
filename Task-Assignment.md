@@ -1,23 +1,26 @@
-**1. Creation of group**
+### **1. Creation of group**
 
-* Consists of four student in one group.
+Consists of four student in one group.
 
-***
-
-**2. Assign Project Leader**
-
-* Muhammad Taqiuddin bin Shokordey has been appointed as the Project Leader.
-
-***
-
-**3. Assign Task**
-
-* System Development and Implementation - All Members
-* Progress Report and Project Documentation - Taqiuddin and Siti Nurfarhanis
-* System Design - Enrico and Taqiuddin
-* System Testing - Syafiqah and Siti Nurfarhanis
+* Muhammad Taqiuddin bin Shokorder 
+* Enrico Julian 
+* Siti Nurfarhanis binti Mohd Mustakin
+* Nur Syafiqah binti Ahmad Shaudi 
 
 ***
+
+### **2. Assign Task**
+
+| Matric No | Name                                 | Task          | Responsibility          |
+| --------- | ------------------------------------ | ------------- | ----------------------- |
+| WIF160072 | Muhammad Taqiuddin bin Shokorder     | Group Leader  | 1.  |
+| WIF160719 | Enrico Julian                        | Programmer    | dasda |
+| WIF160055 | Siti Nurfarhanis binti Mohd Mustakin | Programmer    | adada |
+| WIF160074 | Nur Syafiqah binti Ahmad Shaudi      | Programmer    | dada |
+
+
+
+
 
 
 
