@@ -1,3 +1,4 @@
+
 ## Issue Encountered 
 
 Issues 1
@@ -11,3 +12,10 @@ Issues 2
 
 * Issues = Selection of development tools.
 * Solutions = We have list out several tools for the development such as Netbeans, Eclipse and etc. But since everyone in my group know Netbeans, we has decided to use Netbeans as our IDE. 
+
+***
+
+Issues 3
+
+* Issues = How players will answer the question 
+* Solution = We use keyboard button mapping. Players will use keyboard to answer the question. No pointing devices used for this game. If not, the game won't be able to being answered and played at the same time. 
