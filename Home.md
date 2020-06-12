@@ -5,9 +5,11 @@
 
 ***
 
-Group member:
+:books: What is Concurrent Programming?
+In the simplest ways to described, it's when you are doing something that is more than one and at the same time. Please don't get confuse by parallelism, concurrent is more towards when multiple sequence of operation are run in overlapping periods of time. 
 
-1. Muhammad Taqiuddin bin Shokordey WIF160072 - Group Leader
-2. Enrico Julian WIF160719 - Lead Programmer
-3. Siti Nurfarhanis bt Mohd Mustakin WIF160055 - Programmer
-4. Nur Syafiqah Binti Ahmad Shaudi WIF160074 - Programmer
+Concurrent is a pretty complex subject but dealing with constructor such as threads or locks makes concurrent easy to understand and perform.     
+
+
+
+
