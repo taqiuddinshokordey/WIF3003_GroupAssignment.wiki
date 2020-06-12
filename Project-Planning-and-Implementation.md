@@ -10,12 +10,6 @@
 
 ***
 
-### **Gantt chart [Project Timeline]**
-
-![WhatsApp Image 2020-05-17 at 11 33 33 PM](https://user-images.githubusercontent.com/36468012/82463206-19447700-9aef-11ea-8705-2f1c293e139b.jpeg)[Project Gantt Chart]
-
-
-***
 ### **Project Timeline Explaination**
 
 
@@ -29,6 +23,10 @@
 
 :pushpin:**Testing and documentation** - For this phase, we actually already done it along with the programs. We still do the testing and in the same time, we also did the documentation.  
 
+***
 
+### **Gantt chart [Project Timeline]**
+
+![WhatsApp Image 2020-05-17 at 11 33 33 PM](https://user-images.githubusercontent.com/36468012/82463206-19447700-9aef-11ea-8705-2f1c293e139b.jpeg)[Project Gantt Chart]
  
 
