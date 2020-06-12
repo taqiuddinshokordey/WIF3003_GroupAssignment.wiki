@@ -6,7 +6,9 @@
  [Responsibility](Task-Assignment)	
  
 ### Project Planning and Program Design	
- [Project Planning](Project-Planning-and-Implementation)	
+ [Project Planning](Project-Planning-and-Implementation)
+
+ [Project Design](Project-Design)	
 
  [Selection of Development tools](Selection-of-development-Tools)	
 
