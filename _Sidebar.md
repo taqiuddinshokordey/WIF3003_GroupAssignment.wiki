@@ -1,9 +1,8 @@
 # Menu
- ### Project Overview
-[Introduction to Project Assignment](Introduction-Project)
+ ### Overview
 
  ### Team Formation and Responsibility	
- [Responsibiity](Task-Assignment)	
+ [Responsibility](Task-Assignment)	
  
 ### Project Planning and Program Design	
  [Project Planning](Project-Planning-and-Implementation)	
