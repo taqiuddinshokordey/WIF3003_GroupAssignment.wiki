@@ -36,6 +36,13 @@ The instruction about the button is placed inside the game. Reasons why we're us
 
 ***
 
+**Things that still need to be done**
+
+:pushpin: Checking the score
+
+:pushpin: Checking answer
+
+:pushpin: Getting to the next question 
 
 
 ### Github Repo For Full Code of the System Implementation
