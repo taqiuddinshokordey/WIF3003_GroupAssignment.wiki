@@ -1,3 +1,1 @@
-![Hello](https://imgur.com/Iog2jXi)
-
-[link text](https://www.youtube.com/watch?v=0eS2OOWbX24 "Partial Demo")
+[![Alt text](https://img.youtube.com/vi/0eS2OOWbX24/0.jpg)](https://www.youtube.com/watch?v=0eS2OOWbX24)
