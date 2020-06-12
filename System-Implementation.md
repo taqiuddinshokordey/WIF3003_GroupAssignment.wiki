@@ -1,6 +1,13 @@
 ### **Trivia Quiz Game**
 ***
 
+**About**
+
+Trivia Quiz Game consists of 10 questions and have two player. Player 1 and player 2 will have two different ways in answering the questions. Player 1 will answer with either WASD and player 2 will answer with arrow keys. WASD is stand for W (forwards), A (left), S (backwards) and D (right), which a controller that control the movement of object using computer keyboard. 
+
+The instruction about the button is placed inside the game. Reasons why we're using WASD and arrow keys at the keyboard is because we want the game to be able to played and answered in the same time. Since there only one mouse and one pointing arrow at the computer, it's impossible to make both player answer the questions by clicking on submit button in the same time. In order to solve that, we use keyboard button mapping. 
+
+***
 
 **Rule of the game**
 
@@ -28,6 +35,7 @@
  
 
 ***
+
 
 
 ### Github Repo For Full Code of the System Implementation
