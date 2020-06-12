@@ -36,7 +36,7 @@ The instruction about the button is placed inside the game. Reasons why we're us
 
 ***
 
-**Things that still need to be done**
+**Things that still in progress**
 
 :pushpin: Checking the score
 
@@ -44,6 +44,7 @@ The instruction about the button is placed inside the game. Reasons why we're us
 
 :pushpin: Getting to the next question 
 
+***
 
 ### Github Repo For Full Code of the System Implementation
 `https://github.com/taqiuddinshokordey/WIF3003_GroupAssignment`
