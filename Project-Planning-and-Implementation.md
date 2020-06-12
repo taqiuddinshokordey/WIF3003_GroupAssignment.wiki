@@ -21,7 +21,7 @@
 
 :pushpin:**Implementation** - We started to do full implementation in this phase. Not only implementation, we also do testing and debugging towards our program. the reasons why we still do the testing and debug, is to making sure our programs runs smoothly and free from errors. 
 
-:pushpin:**Testing and documentation** - For this phase, we actually already done it along with the programs. We still do the testing and in the same time, we also did the documentation.  
+:pushpin:**Testing and documentation** - For testing, the process is still ongoing until the implementation and development of the programs complete.   
 
 ***
 
