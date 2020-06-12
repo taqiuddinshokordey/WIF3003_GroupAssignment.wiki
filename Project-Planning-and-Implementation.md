@@ -1,12 +1,12 @@
 ### **Project Planning**
 [based on assignment description from Dr Chiew]
 
-1. Build a simple game using multithreading.
-2. The game accepts three arguments n, t and m, where n >> t.
-3.  After receiving the arguments, the program will sequentially create n random points. 
-4. The points are floating point (floats or doubles) coordinates in a 1000 x 1000 region. 
-5. NO two points should overlap. Each point is represented as an object containing the coordinates.
-6. The program will run for m seconds, or when any one thread has failed to form a single edge after 20 attempts. 
+* Build a simple game using multithreading.
+* The game accepts three arguments n, t and m, where n >> t.
+* After receiving the arguments, the program will sequentially create n random points. 
+* The points are floating point (floats or doubles) coordinates in a 1000 x 1000 region. 
+* NO two points should overlap. Each point is represented as an object containing the coordinates.
+* The program will run for m seconds, or when any one thread has failed to form a single edge after 20 attempts. 
 
 ***
 
