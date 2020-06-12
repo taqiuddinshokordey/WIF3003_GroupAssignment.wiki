@@ -1,5 +1,3 @@
- <iframe width="560" height="315"
-src="https://www.youtube.com/embed/MUQfKFzIOeU" 
-frameborder="0" 
-allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" 
-allowfullscreen></iframe>
+![Partial Demo for Project](https://img.youtube.com/vi/0eS2OOWbX24)
+
+[link text](https://https://youtu.be/0eS2OOWbX24 "Partial Demo")
