@@ -32,7 +32,11 @@ The instruction about the button is placed inside the game. Reasons why we're us
 :beetle: Game ends when one player finished the last question.
 
 :beetle: The game will show how is the winner. 
- 
+
+
+**Flowchart of the system** 
+
+![image](https://user-images.githubusercontent.com/36468185/85696886-e738bd00-b70b-11ea-8c87-d978b20410f8.png)
 
 ***
 
@@ -45,7 +49,6 @@ The instruction about the button is placed inside the game. Reasons why we're us
 :pushpin: Getting to the next question 
 
 ***
-
 
 ### Github Repo For Full Code of the System Implementation
 `https://github.com/taqiuddinshokordey/WIF3003_GroupAssignment`
