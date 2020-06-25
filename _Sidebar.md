@@ -25,6 +25,8 @@
 
  [Week 12](Progress-Week-12)
 
+ [Week 13](Progress-Week-13)
+
  [Issue Encountered](Issue-Encountered)
 	
 ### System Implementation 
