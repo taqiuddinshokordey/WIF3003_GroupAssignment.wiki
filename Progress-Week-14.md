@@ -21,3 +21,5 @@
 1. Check all necessary things before submission. 
 
 ***
+## **Progress of Week 14 By individual**
+By the end of week 14, we manage to complete the 
