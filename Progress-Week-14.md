@@ -22,4 +22,4 @@
 
 ***
 ## **Progress of Week 14 By individual**
-By the end of week 14, we manage to complete the 
+By the end of week 14, we manage to complete the Wiki page, the assignment project and as well as the video presentation.  
