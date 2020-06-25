@@ -19,3 +19,10 @@ Issues 3
 
 * Issues = How players will answer the question 
 * Solution = We use keyboard button mapping. Players will use keyboard to answer the question. No pointing devices used for this game. If not, the game won't be able to being answered and played at the same time. 
+
+
+***
+
+Issues 4
+* Issues = Internet connection slow / unavailable 
+* Solution = We manage to ask Dr Chiew for extra time since one of our group member have poor internet connection and unable to finish the worked on time. 
