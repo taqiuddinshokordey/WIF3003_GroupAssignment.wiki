@@ -1,15 +1,23 @@
-Member's Responsibility and Task
+## **Progress of Week 14 By individual**
 
 ***
-Muhammad Taqiuddin bin Shokordey
+**Muhammad Taqiuddin bin Shokordey**
 
 1. Development of Multithreading Games for Project Submission.
 2. Adding GUI to the Code
-3. Video Presentation for Submission.
+3. Record video for video presentation. 
 
 
-***
-Enrico Julian
+**Enrico Julian**
 
 1. Development of Multithreading Games for Project Submission.
 2. Adding GUI to the Code.
+3. Record video for video presentation. 
+
+**Siti Nurfarhanis**
+
+1. Record video for video presentation.
+1. Do final documentation in the Wiki. 
+1. Check all necessary things before submission. 
+
+***
