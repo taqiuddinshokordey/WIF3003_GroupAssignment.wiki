@@ -1,4 +1,4 @@
-Member's Responsibility and Task
+## **Progress of Week 12 By individual**
 
 ***
 **Muhammad Taqiuddin bin Shokordey**
@@ -15,12 +15,12 @@ Member's Responsibility and Task
 
 
 
-**Siti Nurfarhanis **
+**Siti Nurfarhanis**
 
 1. Design the flow chart for the system. 
 2. Completing the documentation inside the wiki. 
 
 ***
 
-## **Week 12 Overall Progress**
- By week 12, our project assignment has partial completed and ongoing process for testing and debugging. Besides that, we also had finished the documentation needed for second interim and also the demo video for lecturer references. 
+## **Week 13 Overall Progress**
+ By week 13, our program almost finish and all the group member starting to do final editing for the submission. As the conclusion, our group project started to formed as planned and we still need to do the testing and debug the program.  
