@@ -27,9 +27,13 @@ Issues 4
 * Issues = Internet connection slow / unavailable 
 * Solution = We manage to ask Dr Chiew for extra time since one of our group member have poor internet connection and unable to finish the worked on time. 
 
+***
+
 Issues 5
 * Issues = How to implement multithreading to the game
 * Solution = We manage to make the player to play the game simultaneously side by side in order to implement multithreading.
+
+***
 
 Issues 6 
 * Issues = Developing a good multithreading structure
