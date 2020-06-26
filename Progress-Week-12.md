@@ -14,7 +14,8 @@
 2. Complete the documentation in Wiki for lecturer references. 
 
 **Syafiqah**
-1. Prepare the instruction for our project assignment.  
+1. Prepare the instruction for our project assignment.
+1. Testing the program.
 
 ***
 
