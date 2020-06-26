@@ -10,3 +10,5 @@ Trivia Quiz Game consists of 10 questions and have two player. Player 1 and play
 ***
 
 ### Output Of Program
+
+![image](https://user-images.githubusercontent.com/36468185/85858268-ed06cf00-b7ed-11ea-8e10-5f58e128d2dd.png)
