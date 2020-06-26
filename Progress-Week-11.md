@@ -15,7 +15,8 @@
 3. Continue with the implementation phase.
 
 **Syafiqah**
-1. Research on existing system on Multithreading and how to implements it.  
+1. Research on existing system on Multithreading and how to implements it.
+2. Giving some ideas for the system.  
 
 ***
 
