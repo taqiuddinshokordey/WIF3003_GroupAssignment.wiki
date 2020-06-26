@@ -20,6 +20,11 @@
 1. Design the flow chart for the system. 
 2. Completing the documentation inside the wiki. 
 
+**Nur Syafiqah**
+
+1. Development of Multithreading Games using IDE Netbeans.
+2. Updating Progress Wiki in Github.
+
 ***
 
 ## **Week 13 Overall Progress**
