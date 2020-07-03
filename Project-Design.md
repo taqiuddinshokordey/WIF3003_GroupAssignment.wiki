@@ -5,16 +5,9 @@ Trivia Quiz Game consists of 10 questions and have two player. Player 1 and play
 ***
 
 ### The Flow of the System
-![image](https://user-images.githubusercontent.com/36468185/85696886-e738bd00-b70b-11ea-8c87-d978b20410f8.png)
+
 
 ***
 
 ### Output Of Program
 
-**Player 1 win**
-
-![image](https://user-images.githubusercontent.com/36468185/85858268-ed06cf00-b7ed-11ea-8e10-5f58e128d2dd.png)
-
-**Player 2 win**
-
-![image](https://user-images.githubusercontent.com/36468185/85858535-60104580-b7ee-11ea-843e-be971064dff1.png)
