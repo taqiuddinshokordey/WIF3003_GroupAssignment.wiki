@@ -29,8 +29,7 @@
 
  [Week 14](Progress-Week-14)
 
-###Issue Encountered
-(Issue-Encountered)
+[Issue Encountered](Issue-Encountered)
 
 ### System Implementation 
 
