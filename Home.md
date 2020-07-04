@@ -17,6 +17,8 @@
 :snowflake: Updated progress of project.<br />
 :snowflake: Add demo videos for partially done program.<br />
 :snowflake: Update the status of issues and solutions.
+
+***
 ### :books: Quick Note of Concurrent Programming
 
 :pushpin: In the simplest ways to described, it's when you are doing something that is more than one and at the same time. Please don't get confuse by parallelism, concurrent is more towards when multiple sequence of operation are run in overlapping periods of time. 
