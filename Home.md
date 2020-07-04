@@ -7,8 +7,6 @@
 :pushpin: In the simplest ways to described, it's when you are doing something that is more than one and at the same time. Please don't get confuse by parallelism, concurrent is more towards when multiple sequence of operation are run in overlapping periods of time. 
 
 :pushpin:Concurrent is a pretty complex subject but dealing with constructor such as threads or locks makes concurrent easy to understand and perform and of course for avoiding issues like deadlocks.
-
-
 ***
 
 ### :books: Concurrent Programming Course for Software Engineering Student, UM
@@ -18,10 +16,10 @@
 
 ### :trophy: This wiki consists of 7 sections:
 
- :snowflake:Team Formation and Responsibility.<br />
- :snowflake:Project Planning and Program Design. <br />
- :snowflake:Project Progress and Issues Encountered.<br />
- :snowflake:System Implementation.
+ :snowflake: Team Formation and Responsibility.<br />
+ :snowflake: Project Planning and Program Design. <br />
+ :snowflake: Project Progress and Issues Encountered.<br />
+ :snowflake: System Implementation.
 ***
 
 ### :trophy: List of updated sections
