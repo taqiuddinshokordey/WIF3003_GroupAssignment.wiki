@@ -20,9 +20,8 @@
 
 **Nur Syafiqah**
 
-1. Edit the presentation video
-2. Do final documentation in the Wiki. 
-3. Check all necessary things before submission. 
+1. Do final documentation in the Wiki. 
+2. Check all necessary things before submission. 
 ***
 
 ## **Progress of Week 15 Overall Progress**
