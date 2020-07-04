@@ -16,8 +16,8 @@
 :pushpin: Concurrent programming course are introduced to third-year student and in this course, the student will be learning  about Multithreaded Programming, Locks and etc. By the end of this course, the students needed to complete one project assignment that required the student to build a simple game using multithreading. This is to test student ability to implements the concepts of multithreading and solve problems that may occurs.
 ***
 
-### :trophy: This wiki consists of:
- :snowflake: Team Formation and Responsibility
+### :trophy: This wiki consists of 7 sections:
+ :snowflake:Team Formation and Responsibility and contribution.
 
  :snowflake:Project Planning and Program Design 
 
