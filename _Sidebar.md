@@ -12,7 +12,7 @@
 
  [Selection of Development tools](Selection-of-development-Tools)	
 
-### Project Progress and Issue Encountered
+### Project Progress 
  [Week 7](progress-week-7)
 
  [Week 8](Progress-Week-8)	
@@ -29,8 +29,9 @@
 
  [Week 14](Progress-Week-14)
 
- [Issue Encountered](Issue-Encountered)
-	
+###Issue Encountered
+(Issue-Encountered)
+
 ### System Implementation 
 
 [System Implementation](System-implementation)
