@@ -26,5 +26,5 @@
 3. Do final documentation in the Wiki. 
 4. Check all necessary things before submission. 
 ***
-## **Progress of Week 14 By individual**
+## **Progress of Week 14 Overall Progress**
 By the end of week 14, we manage to complete the Wiki page, the assignment project and as well as the video presentation.  
