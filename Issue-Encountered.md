@@ -38,3 +38,9 @@ Issues 5
 Issues 6 
 * Issues = Developing a good multithreading structure
 * Solution = We discuss together a proper and good way of developing a multithreading structure  while also researching a correct implementation example
+
+***
+
+Issues 7
+* Issues = Misunderstanding the project question and develop wrong game
+* Solution = We manage to redo the whole project with the correct game.
