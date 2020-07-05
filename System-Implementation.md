@@ -25,19 +25,9 @@ The program will run for m seconds, or when any one thread has failed to form a 
 
 **Flowchart of the system** 
 
-![image](https://user-images.githubusercontent.com/36468185/85696886-e738bd00-b70b-11ea-8c87-d978b20410f8.png)
 
 ***
 
-**Things that still in progress**
-
-:pushpin: Checking the score
-
-:pushpin: Checking answer
-
-:pushpin: Getting to the next question 
-
-***
 
 ### Github Repo For Full Code of the System Implementation
 `https://github.com/taqiuddinshokordey/WIF3003_GroupAssignment`
