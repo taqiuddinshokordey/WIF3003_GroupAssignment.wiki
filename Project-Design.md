@@ -1,8 +1,3 @@
-### Initial Design
-
-
-
-***
 
 ### The Flow of the System
 
