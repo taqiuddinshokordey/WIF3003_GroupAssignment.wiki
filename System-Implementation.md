@@ -1,7 +1,4 @@
-### **Trivia Quiz Game**
-***
-
-**About**
+### **About**
 
 You are required to build a simple game using multithreading. The game (your program) accepts three arguments, n, t and m, where n >> t. After receiving the arguments, the program will sequentially create n random points. The points are floating point (floats or doubles) coordinates in a 1000 x 1000 region. NO two points should overlap. Each point is represented as an object containing the coordinates.<br/><br/>
 
@@ -23,7 +20,9 @@ The program will run for m seconds, or when any one thread has failed to form a 
 :beetle: GUI will show the results
 ***
 
-**Flowchart of the system** 
+**Flowchart**
+
+![image](https://user-images.githubusercontent.com/36468185/86525660-a59ed380-bebc-11ea-8542-7509eb44f25c.png) 
 
 
 ***
