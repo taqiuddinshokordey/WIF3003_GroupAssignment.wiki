@@ -1,7 +1,7 @@
 # Welcome to the WIF3003_GroupAssignment wiki!
 ***
 
-### :trophy: This wiki consists of 7 sections:
+### :trophy: This wiki consists of 4 sections:
 
  :snowflake: Team Formation and Responsibility.<br />
  :snowflake: Project Planning and Program Design. <br />
