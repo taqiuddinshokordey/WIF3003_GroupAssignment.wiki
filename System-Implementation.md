@@ -3,36 +3,25 @@
 
 **About**
 
-Trivia Quiz Game consists of 10 questions and have two player. Player 1 and player 2 will have two different ways in answering the questions. Player 1 will answer with either WASD and player 2 will answer with arrow keys. WASD is stand for W (forwards), A (left), S (backwards) and D (right), which a controller that control the movement of object using computer keyboard. 
+You are required to build a simple game using multithreading. The game (your program) accepts three arguments, n, t and m, where n >> t. After receiving the arguments, the program will sequentially create n random points. The points are floating point (floats or doubles) coordinates in a 1000 x 1000 region. NO two points should overlap. Each point is represented as an object containing the coordinates.<br/><br/>
 
-The instruction about the button is placed inside the game. Reasons why we're using WASD and arrow keys at the keyboard is because we want the game to be able to played and answered in the same time. Since there only one mouse and one pointing arrow at the computer, it's impossible to make both player answer the questions by clicking on submit button in the same time. In order to solve that, we use keyboard button mapping. 
+After that, your program will launch t threads. Each thread will randomly pick a pair of points to add an edge between them. Use an appropriate data structure to store the pair of connected points. However, NO point should be connected with more than one other point, i.e. each point could be used to form at most one edge (locking needed when forming an edge).<br/><br/>
 
-***
-
-**Rule of the game**
-
-:pushpin: This game consists of two player, (player 1 and player 2). 
-
-:pushpin: 10 questions will be given to the players to answer. 
-
-:pushpin: Players are given limited time to answer the questions before time runs out and the questions change. 
-
-:pushpin: When one player finished all the 10th questions, the games basically ends and player that have most score wins.
-
+The program will run for m seconds, or when any one thread has failed to form a single edge after 20 attempts. Display the number of edges each thread was successfully created.
 ***
  
 **Flow of the game**
 
 :beetle: Game starts
 
-:beetle: Both player start at question number 1. 
+:beetle: Press start game the GUI asks for 3 input: n number of coordinate, t number of thread, m number of second the thread will run
 
-:beetle: Player who answer the question first will move to second questions, while the other player will stay until he answered the questions or the time he has runs out. 
+:beetle: Press proceed to continue to the process of pairing all the edges to a coordinate
 
-:beetle: Game ends when one player finished the last question.
+:beetle: the thread will keep on looping if fail to pair until it manages to pair and until all threads have been paired
 
-:beetle: The game will show how is the winner. 
-
+:beetle: GUI will show the results
+***
 
 **Flowchart of the system** 
 
