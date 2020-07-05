@@ -7,6 +7,8 @@
 
 ### Output Of Program
 
+**This is the example of output for each process**
+
 1) The front panel
 
 ![image](https://user-images.githubusercontent.com/36468185/86534508-9004ca80-bf0b-11ea-8866-4c2280aece4c.png)
