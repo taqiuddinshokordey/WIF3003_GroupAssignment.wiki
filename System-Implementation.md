@@ -28,24 +28,34 @@ The program will run for m seconds, or when any one thread has failed to form a 
 ***
 **Algorithm** 
 
-**Two random number as the coordinate**
+**Raandom double number as the coordinate**
 
-:beetle: Generate point and two floating number as the coordinate.
+:beetle: Generate a double number as the coordinate and store it in coordinate class.
 
-:beetle: Check the two random floating number as it's match with the point object.
+:beetle: Check the random double number in a while loop to not have any duplication with previously made coordinate.
 
-:beetle: Generate new point if the point match with the coordinates. 
+:beetle: Generate new random double number if its a duplicate of the previous coordinate. 
 
-:beetle: Program will end if number of points have reaches to the n. 
+:beetle: Generating coordinate will end if number of random coordinate have reaches n times. 
 <br/><br/>
 
 **Edges**
 
-:beetle:
+:beetle: Lock the thread until the currently running thread has finished pairing.
 
-:beetle:
+:beetle: Take the coordinates from the coordinate class and store in to coordinate object as coordinate one and two.
 
-:beetle:
+:beetle: Do a while loop checking to not have a duplicated coordinate between coordinate one and two.
+
+:beetle: Proceed to store the 2 random coordinates to the edge class a long with the current thread that is executing to a temp variable.
+
+:beetle: Check the temp variable whether the two coordinates in it is a duplicate of the previously made edges.
+
+:beetle: Proceed to store the edges in the arraylist of edge object and the current thread has successfully paired to an edge.
+
+:beetle: Repeats the whole process until t number of threads have finishes.
+
+:beetle: Loop the whole process of pairing to an edge if the thread fails to pair for 20 attempts and if the time limit have not pass
 
 
 ***
