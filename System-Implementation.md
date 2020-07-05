@@ -28,6 +28,25 @@ The program will run for m seconds, or when any one thread has failed to form a 
 ***
 **Algorithm** 
 
+**Two random number as the coordinate**
+
+:beetle: Generate point and two floating number as the coordinate.
+
+:beetle: Check the two random floating number as it's match with the point object.
+
+:beetle: Generate new point if the point match with the coordinates. 
+
+:beetle: Program will end if number of points have reaches to the n. 
+<br/><br/>
+
+**Edges**
+
+:beetle:
+
+:beetle:
+
+:beetle:
+
 
 ***
 
